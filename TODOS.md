@@ -13,3 +13,5 @@
    (using FOO)
    (using FOO A)
    (using FOO function-x)```
+
+- Environment organization sorting by sha256tree rather than name (incompatible change)
