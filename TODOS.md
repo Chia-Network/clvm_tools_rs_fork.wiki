@@ -2,6 +2,7 @@
 
    Allow
 
+   ```
    (namespace FOO
      (defun function-x ...)
      (defconstant A ...)
@@ -11,4 +12,4 @@
 
    (using FOO)
    (using FOO A)
-   (using FOO function-x)
+   (using FOO function-x)```
