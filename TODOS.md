@@ -16,3 +16,5 @@
    ```
 
 - Environment organization sorting by sha256tree rather than name (incompatible change)
+
+- Have cldb spin up a repl at the expression that failed.
