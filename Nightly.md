@@ -1,4 +1,4 @@
-`clvm_tools_rs` has a nightly branch akin to rust's, where features "grow" and morph so people can try them and give feedback before they become an official part of the language.
+`clvm_tools_rs` has a nightly branch [akin to rust's](https://doc.rust-lang.org/book/appendix-07-nightly-rust.html), where features "grow" and morph so people can try them and give feedback before they become an official part of the language.
 
 You can install the nightly branch in your virtualenv with
 
