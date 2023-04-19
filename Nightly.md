@@ -5,3 +5,6 @@ You can install the nightly branch in your virtualenv with
 `pip install git+https://github.com/Chia-Network/clvm_tools_rs.git@nightly`
 
 Install [rust](https://rustup.rs/) first.
+
+Features include:
+* `assign` let-like operators https://github.com/Chia-Network/clvm_tools_rs/pull/103
