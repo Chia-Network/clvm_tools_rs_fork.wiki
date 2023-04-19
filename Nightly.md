@@ -2,6 +2,6 @@
 
 You can install the nightly branch in your virtualenv with
 
-`pip install git+https://github.com/Chia-Network/clvm_tools_rs.git@20220629-typed-language`
+`pip install git+https://github.com/Chia-Network/clvm_tools_rs.git@nightly`
 
 Install [rust](https://rustup.rs/) first.
