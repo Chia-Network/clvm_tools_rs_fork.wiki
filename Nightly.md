@@ -8,3 +8,6 @@ Install [rust](https://rustup.rs/) first.
 
 Features include:
 * `assign` let-like operators https://github.com/Chia-Network/clvm_tools_rs/pull/103
+
+Advanced macro tutorial
+* https://github.com/Chia-Network/clvm_tools_rs/blob/20230531-advanced-macro-tutorial/advanced-macros.md
